@@ -1,9 +1,27 @@
 # Spam SMS Detection
-Uses TF-IDF and Multinomial Naive Bayes to classify SMS text as spam or ham (legitimate).
 
-## Run
-```bash
-pip install -r requirements.txt
-python train.py
-```
-The included CSV is a tiny demonstration dataset. Replace it with a larger labeled SMS dataset for reliable evaluation.
+## Objective
+To identify whether an SMS message is spam or genuine.
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- TF-IDF
+- Multinomial Naive Bayes
+
+## Dataset
+SMS messages with spam and ham labels.
+
+## Algorithm
+TF-IDF Vectorization and Multinomial Naive Bayes.
+
+## How to Run
+1. Install requirements.
+2. Run python train.py.
+
+## Output
+Classifies messages as Spam or Ham.
+
+## Author
+INIYAN PERUMAL B
